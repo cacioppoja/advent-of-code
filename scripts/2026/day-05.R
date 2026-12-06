@@ -1,8 +1,8 @@
 # Program: Advent of Code Day 02
-# Date Created: 2026-12-05
+# Date Created: 2026-12-06
 
 # Part 1 -----------------------------------------------------------------------
-# Write the rules
+# Write the rules as functions
 
 # [A]
 f_append <- function(value, input) {

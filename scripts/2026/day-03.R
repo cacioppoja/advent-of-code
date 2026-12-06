@@ -1,4 +1,4 @@
-# Program: Advent of Code Day 02
+# Program: Advent of Code Day 03
 # Date Created: 2026-12-05
 
 # Part 1 -----------------------------------------------------------------------
